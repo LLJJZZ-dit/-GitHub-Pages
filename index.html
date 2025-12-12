@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏 - Web版</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 贪吃蛇游戏</h1>
+            <p class="subtitle">经典游戏，全新体验</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="game-features">
+                <h2>游戏特色</h2>
+                <ul>
+                    <li>🎮 全键盘控制，流畅操作体验</li>
+                    <li>🧩 智能障碍物系统，每10秒变化</li>
+                    <li>🤖 敌方AI小蛇，会寻找食物</li>
+                    <li>📈 动态难度，长度达到40后增加挑战</li>
+                    <li>🎵 背景音乐系统，多种音效</li>
+                </ul>
+            </div>
+            
+            <div class="game-controls">
+                <h2>操作说明</h2>
+                <div class="controls-grid">
+                    <div class="control-item">
+                        <span class="key">W A S D</span>
+                        <span class="desc">控制移动</span>
+                    </div>
+                    <div class="control-item">
+                        <span class="key">+ / -</span>
+                        <span class="desc">调整速度</span>
+                    </div>
+                    <div class="control-item">
+                        <span class="key">M</span>
+                        <span class="desc">音乐开关</span>
+                    </div>
+                    <div class="control-item">
+                        <span class="key">N</span>
+                        <span class="desc">切换歌曲</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button id="start-game" class="btn btn-primary">开始游戏</button>
+                <button id="view-scores" class="btn btn-secondary">查看排行榜</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>使用 HTML5 Canvas 和 JavaScript 构建 | 部署于 GitHub Pages</p>
+        </footer>
+    </div>
+    
+    <script>
+        // 开始游戏按钮点击事件
+        document.getElementById('start-game').addEventListener('click', function() {
+            window.location.href = 'login.html';
+        });
+        
+        // 查看排行榜按钮点击事件
+        document.getElementById('view-scores').addEventListener('click', function() {
+            alert('排行榜功能开发中...');
+        });
+    </script>
+</body>
+</html>
