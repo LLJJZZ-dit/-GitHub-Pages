@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #game-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        #game-canvas {
+            border: 2px solid #333;
+            background: #000;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        .game-ui {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            background: #222;
+            color: white;
+        }
+        
+        .game-controls {
+            text-align: center;
+            margin: 10px 0;
+        }
+        
+        .btn-game {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin: 0 5px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        
+        .btn-game:hover {
+            background: #45a049;
+        }
+        
+        .user-info {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .user-info a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        
+        .user-info a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 贪吃蛇游戏</h1>
+            <div class="user-info">
+                欢迎, <span id="current-user">玩家</span> | 
+                <a href="#" id="logout">退出</a>
+            </div>
+        </header>
+        
+        <div id="game-container">
+            <div class="game-ui">
+                <div>分数: <span id="score">0</span></div>
+                <div>长度: <span id="length">3</span></div>
+                <div>速度: <span id="speed">10</span></div>
+                <div>敌方蛇: <span id="enemies">3</span></div>
+            </div>
+            
+            <canvas id="game-canvas" width="800" height="600"></canvas>
+            
+            <div class="game-controls">
+                <button id="pause-btn" class="btn-game">暂停</button>
+                <button id="restart-btn" class="btn-game">重新开始</button>
+                <button id="music-btn" class="btn-game">音乐: 开</button>
+                <button id="sound-btn" class="btn-game">音效: 开</button>
+            </div>
+            
+            <div class="controls-info">
+                <p>移动: WASD | 加速/减速: +/- | 音乐控制: M/N</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/game.js"></script>
+</body>
+</html>
